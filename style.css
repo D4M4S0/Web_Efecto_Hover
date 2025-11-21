@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0b0f24; /* Fondo oscuro azulado futurista */
+}
+
+.lista h2 {
+    color: #8ab4ff;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 6px #4f79ff;
+}
+
+.lista ul li {
+    position: relative;
+    list-style: none;
+    margin: 8px 0;
+    color: #cdd7f6;
+    border-left: 3px solid #6f00ff; /* Púrpura intenso */
+    cursor: pointer;
+    left: 0;
+    transition: 0.3s ease;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.lista ul li::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #6f00ff, #00b4ff, #00ffd5);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: 0.3s ease;
+}
+
+.lista ul li:hover::before {
+    transform: scaleX(1);
+}
+
+.lista ul li:hover {
+    left: 12px;
+    transform: translateY(-2px);
+}
+
+.lista ul li span {
+    position: relative;
+    padding: 10px;
+    display: inline-block;
+    z-index: 1;
+    transition: 0.3s ease;
+}
+
+.lista ul li:hover span {
+    color: #0b0f24;
+}
